@@ -1,0 +1,62 @@
+<!--090p-->
+
+<!--
+select태그는 콤보박스 형성
+<option value = "서버에 전송할 값">웹 브라우저에 표시할 값</option>
+-->
+
+
+<!DOCTYPE html> <!--DTD:문서의 정의-->
+<html lang = "ko">
+    <head>
+        <meta charset = "UTF-8">
+        <meta http-equiv = "X-UA-Compatible" content = "IE = edge">
+        <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+        <title>My first web page!</title>
+    </head>
+    <body>  
+        <select name = "City" id = "City">
+            <optgroup label = "과일">
+                <option value = "사과">사과</option>
+                <option value = "바나나">바나나</option>
+            </optgroup>
+            <optgroup label = "오징어">
+                <option value = "오징어">오징어</option>
+                <option value = "갑오징어">갑오징어</option>
+            </optgroup>
+            <option value = "강북구">강북구</option>
+            <option value = "강남구">강남구</option>
+        </select>
+        
+        <select name = "City" id = "City">
+            <optgroup label = "과일">
+                <option value = "사과">사과</option>
+                <option value = "바나나">바나나</option>
+            </optgroup>
+            <optgroup label = "오징어">
+                <option value = "오징어">오징어</option>
+                <option value = "갑오징어">갑오징어</option>
+            </optgroup>
+            <option value = "강북구" selected>강북구</option>
+            <option value = "강남구">강남구</option>
+        </select>
+
+        <select name = "Ghost" id = "Ghost" size = "3">
+            <option value = "일본어로">오바케</option>
+            <option value = "영어로">고스트</option>
+            <option value = "영어으로">곳으트</option>
+            <option value = "일본어으로">옵아케</option>
+            <option value = "일본어으으로">옵앜에</option>
+            <option value = "영어으로">곳읕으</option>
+        </select>
+
+        <select name = "Grape" id = "Grape" multiple>
+            <option value = "일본어로">부도</option>
+            <option value = "영어로">그레이프</option>
+            <option value = "영어으로">그레잎으</option>
+            <option value = "일본어으로">붇오</option>
+            <option value = "일본어으으로">국가 부도의 날</option>
+            <option value = "영어으로">글에잎으</option>
+        </select>
+    </body>
+</html>

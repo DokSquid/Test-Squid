@@ -73,6 +73,47 @@
         </table>
         <table>
             <caption>표의 제목</caption>
+            <!--
+            표에서도 행을 묶어 그룹화할 수 있어요! -> thead, tfoot, tbody 태그를 사용해 보세요!
+            각각 헤더영역, 푸터영역, 본문 영역에 해당하는 행 그룹지어요
+            -->
+            <thead>
+                <tr>
+                    <th>번호</th>
+                    <th>상품명</th>
+                    <th>수량</th>
+                    <th>가격</th>
+                </tr> <!--tr태그는 행을 생성합니다.-->
+            </thead>
+            <tfoot>
+                <tr>
+                    <td>1</td>
+                    <td>콜라</td>
+                    <td>1개</td>
+                    <td>1500원</td>
+                </tr> <!--tr태그는 행을 생성합니다.-->
+            </tfoot>
+            <tbody>
+                <tr>
+                    <td>2</td>
+                    <td>사이다</td>
+                    <td>2개</td>
+                    <td>1000원</td>
+                </tr> <!--tr태그는 행을 생성합니다.-->
+            </tbody>
+        </table>
+        
+        <!--
+        col과 colgroup 태그
+        열을 그룹화 하고싶나요? 다음과 같이 하세요!
+        <col>
+        <colgroup span = "그룹화할 열의 개수">
+        -->
+        <table>
+            <caption>표의 제목</caption>
+            <col style = "width : 80px">
+            <colgroup span = "2" style = "width : 150px"></colgroup>
+            <col style = "width : 100px">
             <tr>
                 <th>번호</th>
                 <th>상품명</th>
@@ -98,5 +139,10 @@
                 <td>1000원</td>
             </tr> <!--tr태그는 행을 생성합니다.-->
         </table>
+
+        <!--
+        scope 속성 이 궁금하시다면 106p찾아 보세요
+        여기서는 귀찮아서 설명안함
+        -->
     </body>
 </html>

@@ -1,0 +1,17 @@
+/* 132p */
+
+/*
+
+선택자{속성 : 값;}
+
+ex)
+h1{
+    font-size:24px;
+    color:red;
+}
+
+내부 스타일 시트 <style>CSS코드</style>
+
+외부 스타일 시트 <link rel = "stylesheet" href = "CSS 파일 경로">
+
+*/
